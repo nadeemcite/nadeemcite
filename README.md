@@ -33,6 +33,7 @@ I ship one small project every weekend. Latest below, full list at **[devnadeem.
 <!-- weekend:start -->
 | # | Date | Project | What it does |
 | --- | --- | --- | --- |
+| 02 | 22 Nov 2026 | **[google-health-sync](https://github.com/nadeemcite/google-health-sync)** · [live demo (synthetic data)](https://nadeemcite.github.io/google-health-sync/) | Self-hosted sync of my Fitbit and Pixel Watch data into SQLite, with weekly sleep, heart and weight reports and an AI chat over my own health data (any OpenAI-compatible model or Ollama). It runs with one command or on a schedule on a Raspberry Pi. I kept it self-hosted on purpose because it handles health records. |
 | 01 | 15 Nov 2026 | **[PageMind](https://github.com/nadeemcite/pagemind)** (fork of CrossPoint Reader) | Select a passage on my e-reader, tap Ask AI, and read an explanation, definition or translation right on the e-ink screen. Custom firmware for the Xteink X4 Pro plus a small AI server you host on your own Google Cloud. Built with Claude Code as my pair programmer. |
 <!-- weekend:end -->
 
