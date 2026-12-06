@@ -33,8 +33,9 @@ I ship one small project every weekend. Latest below, full list at **[devnadeem.
 <!-- weekend:start -->
 | # | Date | Project | What it does |
 | --- | --- | --- | --- |
+| 04 | 6 Dec 2026 | **[Plainread](https://github.com/nadeemcite/plainread)** · [live demo](https://plainread.devnadeem.com) | It takes an English PDF or EPUB and rewrites it at your reading level (CEFR A2, B1 or B2). You get the same story in simpler words, or a translation if you want one. It works with any OpenAI-compatible model, including a free local one on Ollama, and it's open source. |
+| 03 | 29 Nov 2026 | **[Power Monitor](https://github.com/nadeemcite/power-monitor)** · [how it works](https://devnadeem.com/power-monitor) · [example report](https://print.devnadeem.com/reports/power-report.html) | My Mac mini logs every power cut at home, so I can see when cuts usually hit and keep things charged before they do. Runs on its own on macOS or a Raspberry Pi, with optional Discord alerts. |
 | 02 | 22 Nov 2026 | **[google-health-sync](https://github.com/nadeemcite/google-health-sync)** · [live demo (synthetic data)](https://nadeemcite.github.io/google-health-sync/) | Self-hosted sync of my Fitbit and Pixel Watch data into SQLite, with weekly sleep, heart and weight reports and an AI chat over my own health data (any OpenAI-compatible model or Ollama). It runs with one command or on a schedule on a Raspberry Pi. I kept it self-hosted on purpose because it handles health records. |
-| 01 | 15 Nov 2026 | **[PageMind](https://github.com/nadeemcite/pagemind)** (fork of CrossPoint Reader) | Select a passage on my e-reader, tap Ask AI, and read an explanation, definition or translation right on the e-ink screen. Custom firmware for the Xteink X4 Pro plus a small AI server you host on your own Google Cloud. Built with Claude Code as my pair programmer. |
 <!-- weekend:end -->
 
 ### Studying in public
