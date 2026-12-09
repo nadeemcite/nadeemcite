@@ -6,7 +6,8 @@
   <a href="https://devnadeem.com">Website</a> ·
   <a href="https://www.linkedin.com/in/nadeem-sajjad/">LinkedIn</a> ·
   <a href="https://x.com/nadym_sazad">X</a> ·
-  <a href="mailto:nadeem.sajjad.1991@gmail.com">Email</a>
+  <a href="mailto:nadeem.sajjad.1991@gmail.com">Email</a> ·
+  <a href="https://www.youtube.com/@BackpropDaily">YouTube (Backprop Daily)</a>
 </p>
 
 ---
